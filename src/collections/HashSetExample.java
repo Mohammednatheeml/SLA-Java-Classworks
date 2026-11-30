@@ -21,9 +21,13 @@ public class HashSetExample {
 		set.add("Java");
 		set.add("Python");
 		set.add("SQL");
-
+		
+		
 		System.out.println(set);
-
+		set.remove("Python");
+		System.out.println(set.contains("Java"));
+		System.out.println(set.size());
+		System.out.println(set);
 
 	}
 
