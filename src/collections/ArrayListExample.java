@@ -13,6 +13,7 @@ public class ArrayListExample {
 		array.add("Rafi");
 		array.add("Shahuban");
 		array.add("Lukman");
+		System.out.println(array);
 		array.set(0, "Lukman");
 		array.add(1,"Natheem");
 		array.remove(5);

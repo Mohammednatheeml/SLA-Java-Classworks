@@ -33,8 +33,8 @@ public class HashMapExample {
 		System.out.println(map.size());
 		System.out.println(map.isEmpty());
 		
-		for (Map.Entry<Integer, String> entry : map.entrySet()) {
-		    System.out.println(entry.getKey() + " : " + entry.getValue());
+		for(Map.Entry<Integer, String> entry : map.entrySet()) {
+			System.out.println(entry.getKey() + ":" + entry.getValue());
 		}
 	}
 }
