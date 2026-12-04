@@ -36,7 +36,8 @@ public class DequeueExample {
         dq.addFirst(10);
         dq.addLast(20);
         dq.addLast(30);
-
+        
+        System.out.println(dq.offer(12)); //ennoda size 3 thaan but offer use pannumbothu space irundha true nu return pannitu add aahum apd illana false varum ...error varaama irukanum na offer use pannalam
         System.out.println("Deque: " + dq);
 
         System.out.println("Removed: " + dq.takeFirst());
